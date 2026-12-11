@@ -26,7 +26,7 @@
 
 ## 배포
 
-[자기소개 웹페이지 열기](https://gyungmini306-blip.github.io/codyssey-intro/)
+[자기소개 웹페이지 열기](https://gyungmini306-blip.github.io/codyssey-1-1/)
 
 GitHub Pages는 이 저장소의 `main` 브랜치 루트에서 페이지를 배포합니다.
 
